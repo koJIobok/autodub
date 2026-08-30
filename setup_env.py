@@ -1,7 +1,7 @@
 """Create a autodub Python environment, then run the stage-based installer.
 
 Default behavior creates a project-local ``.venv``. Use ``--shared`` to create
-or reuse ``~/.venvs/videolingo`` so multiple autodub checkouts share the same
+or reuse ``~/.venvs/autodub`` so multiple autodub checkouts share the same
 heavy dependencies (PyTorch, WhisperX, Demucs, etc.).
 """
 
@@ -19,7 +19,7 @@ from pathlib import Path
 PYTHON_VERSION = "3.10"
 SCRIPT_DIR = Path(__file__).resolve().parent
 LOCAL_VENV = SCRIPT_DIR / ".venv"
-SHARED_VENV = Path.home() / ".venvs" / "videolingo"
+SHARED_VENV = Path.home() / ".venvs" / "autodub"
 
 
 def run(cmd: list[str], check: bool = True, **kwargs) -> subprocess.CompletedProcess:

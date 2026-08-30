@@ -22,7 +22,7 @@ echo %C_CYAN%Log file:%C_RESET% %LOGFILE%
 set "VENV_LABEL="
 set "VENV_PY="
 
-set "SHARED_VENV=%USERPROFILE%\.venvs\videolingo"
+set "SHARED_VENV=%USERPROFILE%\.venvs\autodub"
 if exist "%SHARED_VENV%\Scripts\python.exe" (
     set "VENV_LABEL=shared venv"
     set "VENV_PY=%SHARED_VENV%\Scripts\python.exe"
@@ -37,14 +37,14 @@ if exist ".venv\Scripts\python.exe" (
 
 where conda >nul 2>nul
 if %errorlevel%==0 (
-    echo %C_YELLOW%No uv venv found, falling back to Conda env "videolingo"...%C_RESET%
-    call conda activate videolingo
+    echo %C_YELLOW%No uv venv found, falling back to Conda env "autodub"...%C_RESET%
+    call conda activate autodub
     if errorlevel 1 (
-        echo %C_RED%ERROR: Failed to activate Conda env "videolingo".%C_RESET%
+        echo %C_RED%ERROR: Failed to activate Conda env "autodub".%C_RESET%
         goto install_failed
     )
-    if /I not "!CONDA_DEFAULT_ENV!"=="videolingo" (
-        echo %C_RED%ERROR: Conda env "videolingo" is not active. Current env: !CONDA_DEFAULT_ENV!%C_RESET%
+    if /I not "!CONDA_DEFAULT_ENV!"=="autodub" (
+        echo %C_RED%ERROR: Conda env "autodub" is not active. Current env: !CONDA_DEFAULT_ENV!%C_RESET%
         goto install_failed
     )
     python installer.py --check --quiet

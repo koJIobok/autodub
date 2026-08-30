@@ -28,7 +28,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-STATE_FILE = Path(sys.prefix) / ".videolingo-install.json"
+STATE_FILE = Path(sys.prefix) / ".autodub-install.json"
 REQUIREMENTS = ROOT / "requirements.txt"
 
 TORCH_VERSION = "2.8.0"
