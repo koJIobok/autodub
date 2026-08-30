@@ -9,8 +9,8 @@ touch the pipeline.
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass, field
-from typing import Callable, Optional
+from dataclasses import dataclass
+from typing import Callable
 
 from core.utils import load_key, rprint
 
@@ -208,7 +208,10 @@ def _synth_f5tts_local(text: str, save_as: str, entry: dict) -> None:
 
 def _check_f5_local() -> tuple:
     try:
-        import f5_tts  # noqa: F401
+        import importlib.util
+
+        if importlib.util.find_spec("f5_tts") is None:
+            raise ImportError
     except ImportError:
         return False, "не установлен пакет f5-tts (pip install f5-tts)"
     return True, ""

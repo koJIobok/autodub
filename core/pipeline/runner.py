@@ -11,7 +11,6 @@ from dataclasses import dataclass, field
 from typing import Optional
 
 from core.pipeline.graph import Pipeline, config_hash
-from core.pipeline.stage import Stage
 
 STAGE_LOG_DIR = "output/log/stages"
 

@@ -8,13 +8,12 @@ import statistics
 
 import pandas as pd
 
-from core.segment.metrics import calc_len, segment_limits
+from core.segment.metrics import segment_limits
 from core.segment.splitter import (
     BY_LLM,
     BY_MECHANICAL,
     Chunk,
     Word,
-    joiner,
     merge_short,
     reset_joiner_cache,
     split_by_llm,

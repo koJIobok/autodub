@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 from core.segment.llm_split import llm_split_point
-from core.segment.metrics import calc_len, ends_clause, ends_sentence, segment_limits
+from core.segment.metrics import calc_len, ends_clause, ends_sentence
 from core.utils import check_cancel, get_joiner, load_key, rprint
 
 MAX_LLM_ROUNDS = 6

@@ -6,7 +6,7 @@ import os
 
 import streamlit as st
 
-from core.pipeline import BLOCKED, DONE, ERROR, PENDING, RUNNING, STALE, read_stage_log
+from core.pipeline import BLOCKED, DONE, ERROR, PENDING, STALE, read_stage_log
 from ui.common import (
     STATUS_ICON,
     STATUS_LABEL,

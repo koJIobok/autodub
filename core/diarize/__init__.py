@@ -86,7 +86,6 @@ def display_name(speaker_id: str) -> str:
 
 def diarize_main() -> None:
     df = pd.read_excel(_2_CLEANED_CHUNKS)
-    n_words = len(df)
 
     if not load_key("diarize.enabled"):
         rprint("[yellow]Диаризация отключена в настройках — один спикер.[/yellow]")
