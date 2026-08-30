@@ -1,0 +1,4 @@
+# Optional: local voice cloning on GPU (voices.clone_backend = f5tts_local).
+# Installed separately because it pulls a large model stack that most users
+# only need if they clone locally rather than through an API.
+f5-tts
